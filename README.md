@@ -29,50 +29,33 @@ tags, formulários validados e confirmação antes da remoção de uma mensagem.
 
 ## Evolução do projeto e capturas de tela
 
-Os espaços abaixo estão reservados para inserir imagens das etapas. Substitua
-cada indicação pela captura correspondente, por exemplo:
-`![Descrição da imagem](URL_DA_IMAGEM)`.
-
 ### Parte 1 — Aplicação inicial
 
 Projeto Django em execução e primeira página da aplicação.
-
-**Imagem para inserir:** captura da aplicação em execução.
+https://github.com/Vianjus/demo_django/tree/bcc481-django-parte1
 
 ### Parte 2 — Páginas e painel administrativo
 
 Página inicial, página **Sobre** e gerenciamento de mensagens pelo Django
 Admin.
-
-**Imagem para inserir:** página inicial.  
-**Imagem para inserir:** mensagens no painel administrativo.  
-**Imagem para inserir:** página **Sobre**.
+https://github.com/Vianjus/demo_django/tree/bcc481-django-parte2
 
 ### Parte 3 — Categorias
 
 Cadastro e consulta de categorias relacionadas às mensagens.
-
-**Imagem para inserir:** categorias cadastradas pelo terminal.
+https://github.com/Vianjus/demo_django/tree/bcc481-django-parte3
 
 ### Parte 4 — Tags
 
 Inclusão de tags e associação delas às mensagens, visíveis também no painel
 administrativo.
-
-**Imagem para inserir:** mensagens e tags no painel administrativo.
+https://github.com/Vianjus/demo_django/tree/bcc481-django-parte4
 
 ### Parte 5 — Criação pública de mensagens (06/12/2026)
 
 Formulário público para publicar mensagens, incluindo título, conteúdo, autor,
 categoria e tags separadas por vírgulas.
-
-**Tela de mensagens**
-
-<img width="1903" height="1022" alt="Tela de mensagens da 5ª entrega" src="https://github.com/user-attachments/assets/7fdb0406-4a2d-4c7d-b64e-de1c8a470bc8" />
-
-**Tela de nova mensagem**
-
-<img width="922" height="972" alt="Tela de nova mensagem da 5ª entrega" src="https://github.com/user-attachments/assets/298a2de3-0f4f-4ff9-9845-dd69fb38d58b" />
+https://github.com/Vianjus/demo_django/tree/bcc481-django-parte5
 
 ### Parte 6 — Edição e remoção (CRUD completo)
 
@@ -80,10 +63,17 @@ Edição de mensagens existentes, atualização das tags e remoção protegida p
 uma página de confirmação. A remoção efetiva acontece somente ao confirmar
 pelo formulário POST.
 
-**Imagem para inserir:** formulário de edição preenchido.  
-**Imagem para inserir:** confirmação antes de remover.  
-**Imagem para inserir:** listagem após a remoção.  
-**Imagem para inserir:** validação do formulário ou página 404.
+Formulário de edição preenchido.  
+<img width="940" height="961" alt="image" src="https://github.com/user-attachments/assets/046e8164-23be-445d-858b-791017e46672" />
+
+Confirmação antes de remover.  
+<img width="1125" height="561" alt="image" src="https://github.com/user-attachments/assets/1c73bacf-6494-4041-b6bb-61c98b1978c3" />
+
+Listagem após a remoção.  
+<img width="963" height="933" alt="image" src="https://github.com/user-attachments/assets/aefb2c7f-5682-4ce7-9c93-32865268e363" />
+
+Validação do formulário ou página 404.
+<img width="1463" height="702" alt="image" src="https://github.com/user-attachments/assets/ff402ee0-0a84-499b-83d1-d0afcfe5be9e" />
 
 ## Como executar
 
