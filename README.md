@@ -32,36 +32,36 @@ tags, formulários validados e confirmação antes da remoção de uma mensagem.
 ### Parte 1 — Aplicação inicial
 
 Projeto Django em execução e primeira página da aplicação.
+
 https://github.com/Vianjus/demo_django/tree/bcc481-django-parte1
 
 ### Parte 2 — Páginas e painel administrativo
 
-Página inicial, página **Sobre** e gerenciamento de mensagens pelo Django
-Admin.
+Página inicial, página **Sobre** e gerenciamento de mensagens pelo Django Admin.
+
 https://github.com/Vianjus/demo_django/tree/bcc481-django-parte2
 
 ### Parte 3 — Categorias
 
 Cadastro e consulta de categorias relacionadas às mensagens.
+
 https://github.com/Vianjus/demo_django/tree/bcc481-django-parte3
 
 ### Parte 4 — Tags
 
-Inclusão de tags e associação delas às mensagens, visíveis também no painel
-administrativo.
+Inclusão de tags e associação delas às mensagens, visíveis também no painel administrativo.
+
 https://github.com/Vianjus/demo_django/tree/bcc481-django-parte4
 
 ### Parte 5 — Criação pública de mensagens
 
-Formulário público para publicar mensagens, incluindo título, conteúdo, autor,
-categoria e tags separadas por vírgulas.
+Formulário público para publicar mensagens, incluindo título, conteúdo, autor, categoria e tags separadas por vírgulas.
+
 https://github.com/Vianjus/demo_django/tree/bcc481-django-parte5
 
 ### Parte 6 — Edição e remoção (CRUD completo)
 
-Edição de mensagens existentes, atualização das tags e remoção protegida por
-uma página de confirmação. A remoção efetiva acontece somente ao confirmar
-pelo formulário POST.
+Edição de mensagens existentes, atualização das tags e remoção protegida por uma página de confirmação. A remoção efetiva acontece somente ao confirmar pelo formulário POST.
 
 Formulário de edição preenchido.  
 <img width="940" height="961" alt="image" src="https://github.com/user-attachments/assets/046e8164-23be-445d-858b-791017e46672" />
