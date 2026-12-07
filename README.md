@@ -61,13 +61,18 @@ administrativo.
 
 **Imagem para inserir:** mensagens e tags no painel administrativo.
 
-### Parte 5 — Criação pública de mensagens
+### Parte 5 — Criação pública de mensagens (06/12/2026)
 
 Formulário público para publicar mensagens, incluindo título, conteúdo, autor,
 categoria e tags separadas por vírgulas.
 
-**Imagem para inserir:** formulário de nova mensagem.  
-**Imagem para inserir:** mensagem publicada com categoria e tags na listagem.
+**Tela de mensagens**
+
+<img width="1903" height="1022" alt="Tela de mensagens da 5ª entrega" src="https://github.com/user-attachments/assets/7fdb0406-4a2d-4c7d-b64e-de1c8a470bc8" />
+
+**Tela de nova mensagem**
+
+<img width="922" height="972" alt="Tela de nova mensagem da 5ª entrega" src="https://github.com/user-attachments/assets/298a2de3-0f4f-4ff9-9845-dd69fb38d58b" />
 
 ### Parte 6 — Edição e remoção (CRUD completo)
 
