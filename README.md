@@ -51,7 +51,7 @@ Inclusão de tags e associação delas às mensagens, visíveis também no paine
 administrativo.
 https://github.com/Vianjus/demo_django/tree/bcc481-django-parte4
 
-### Parte 5 — Criação pública de mensagens (06/12/2026)
+### Parte 5 — Criação pública de mensagens
 
 Formulário público para publicar mensagens, incluindo título, conteúdo, autor,
 categoria e tags separadas por vírgulas.
